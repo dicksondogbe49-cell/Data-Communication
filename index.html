@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Data Communication Assignment — Summary</title>
+<meta name="description" content="A professional summary of Data Communication: signals, media, topologies, protocols and security, with a telegraph diagram." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="hero">
+  <span class="eyebrow">Course Summary</span>
+  <h1>DATA COMMUNICATION</h1>
+  <p> <h3 style="margin:0 0 6px;color:#fdfdfd;font-size:22px">"A Brief Summary of Everything I Have Studied — From Signals and The Telegraph to Protocols, Topologies and Network Security.</p>
+</header>
+
+<!-- 3 MENUS + 3 LINKS -->
+<nav class="main" aria-label="Main">
+  <div class="wrap">
+    <ul>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#fundamentals">Fundamentals</a></li>
+      <li><a href="#telegraph">Telegraph</a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="#networks">Networks</a></li>
+      <li><a href="#inspiration">Inspiration</a></li>
+      <li><a href="#resources">Resources</a></li>
+    </ul>
+
+<main>
+
+  <!-- PROFILE -->
+  <section id="profile">
+    <div class="profile">
+      <img src="IMG/PIC.jpg" alt="Student portrait" />
+      <div>
+        <span class="eyebrow">About Me</span>
+        <h2>PERSONAL PROFILE</h2>
+        <h3 style="margin:0 0 6px;color:#fff;font-size:28px">DICKSON PAA KWESI MAWUKO - DOGBE</h3>
+        <p class="id">ID: PUIT/24110050</p>
+        <p style="color:var(--muted)">
+          I am a passionate level 200 student of Pentecost University Offering BSc. Information Technology with a deep 
+          interest in Computer Networks and Data Communication. This page summarises the key
+          concepts I have learnt in my Data Communication course.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: FUNDAMENTALS -->
+  <section id="fundamentals">
+    <span class="eyebrow">Section 01</span>
+    <h2>FUNDAMENTALS OF DATA COMMUNICATION</h2>
+    <div class="grid">
+      <p>Data communication is the exchange of digital data between two or more devices through a transmission medium. The five components are <strong>message, sender, receiver, medium</strong> and <strong>protocol</strong>.</p>
+      <p>Data flows in <strong>simplex</strong> (one direction), <strong>half-duplex</strong> (one direction at a time) or <strong>full-duplex</strong> (both directions). Signals can be analog or digital, characterised by amplitude, frequency and phase.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 2: TELEGRAPH -->
+  <section id="telegraph">
+    <span class="eyebrow">Section 02</span>
+    <h2>THE TELEGRAPH — Where It All Began</h2>
+    <p style="color:var(--muted);max-width:780px">Invented by Samuel Morse in the 1830s, the electric telegraph was the first practical system for long-distance digital communication. A key, battery and electromagnet sent coded pulses (Morse code) along a single wire, with the earth completing the circuit.</p>
+
+    <figure>
+      <svg viewBox="0 0 900 440" style="width:100%;height:auto" role="img" aria-label="Telegraph circuit diagram">
+        <text x="120" y="28" text-anchor="middle" fill="#22d3ee" font-family="Arial" font-weight="bold" font-size="18" letter-spacing="2">SENDER STATION</text>
+        <g transform="translate(40,80)">
+          <rect x="0" y="20" width="60" height="50" fill="#1f2a4a" stroke="#3b82f6" stroke-width="2"/>
+          <line x1="15" y1="10" x2="15" y2="20" stroke="#fff" stroke-width="3"/>
+          <line x1="45" y1="0"  x2="45" y2="20" stroke="#fff" stroke-width="3"/>
+          <text x="30" y="90" text-anchor="middle" fill="#e7ecf5" font-size="12">Battery</text>
+        </g>
+        <g transform="translate(160,90)">
+          <rect x="0" y="40" width="90" height="14" fill="#22d3ee"/>
+          <line x1="10" y1="40" x2="60" y2="10" stroke="#fff" stroke-width="4"/>
+          <circle cx="60" cy="10" r="6" fill="#3b82f6"/>
+          <line x1="70" y1="38" x2="70" y2="54" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>
+          <text x="45" y="80" text-anchor="middle" fill="#e7ecf5" font-size="12">Telegraph Key</text>
+        </g>
+        <line x1="100" y1="105" x2="160" y2="105" stroke="#3b82f6" stroke-width="3"/>
+        <line x1="250" y1="105" x2="640" y2="105" stroke="#3b82f6" stroke-width="3"/>
+        <text x="445" y="95" text-anchor="middle" fill="#9aa6c2" font-size="13" font-style="italic">Single overhead wire (long distance)</text>
+        <text x="780" y="28" text-anchor="middle" fill="#22d3ee" font-family="Arial" font-weight="bold" font-size="18" letter-spacing="2">RECEIVER STATION</text>
+        <g transform="translate(640,80)">
+          <rect x="0" y="20" width="100" height="60" fill="#1f2a4a" stroke="#3b82f6" stroke-width="2"/>
+          <path d="M20 35 Q30 25 40 35 Q50 45 60 35 Q70 25 80 35" fill="none" stroke="#fff" stroke-width="2"/>
+          <circle cx="50" cy="60" r="8" fill="#22d3ee"/>
+          <text x="50" y="100" text-anchor="middle" fill="#e7ecf5" font-size="12">Electromagnet (Sounder)</text>
+        </g>
+        <line x1="70" y1="150" x2="70" y2="220" stroke="#3b82f6" stroke-width="3"/>
+        <line x1="690" y1="140" x2="690" y2="220" stroke="#3b82f6" stroke-width="3"/>
+        <g transform="translate(45,220)">
+          <line x1="25" y1="0" x2="25" y2="10" stroke="#fff" stroke-width="2"/>
+          <line x1="5" y1="10" x2="45" y2="10" stroke="#fff" stroke-width="3"/>
+          <line x1="12" y1="18" x2="38" y2="18" stroke="#fff" stroke-width="3"/>
+          <line x1="19" y1="26" x2="31" y2="26" stroke="#fff" stroke-width="3"/>
+          <text x="25" y="48" text-anchor="middle" fill="#fff" font-size="12">Earth Ground</text>
+        </g>
+        <g transform="translate(665,220)">
+          <line x1="25" y1="0" x2="25" y2="10" stroke="#fff" stroke-width="2"/>
+          <line x1="5" y1="10" x2="45" y2="10" stroke="#fff" stroke-width="3"/>
+          <line x1="12" y1="18" x2="38" y2="18" stroke="#fff" stroke-width="3"/>
+          <line x1="19" y1="26" x2="31" y2="26" stroke="#fff" stroke-width="3"/>
+          <text x="25" y="48" text-anchor="middle" fill="#fff" font-size="12">Earth Ground</text>
+        </g>
+        <line x1="70" y1="80" x2="70" y2="105" stroke="#3b82f6" stroke-width="3"/>
+        <g transform="translate(330,140)">
+          <rect x="0" y="0" width="240" height="40" fill="#0b1020" stroke="#1f2a4a"/>
+          <text x="120" y="18" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="bold" font-size="13" letter-spacing="3">· — ·   · ·   — — —</text>
+          <text x="120" y="33" text-anchor="middle" fill="#fff" font-size="12">Morse code pulses on the wire</text>
+        </g>
+        <g transform="translate(40,320)">
+
+          <text x="0" y="0" fill="#fff" font-weight="bold" font-size="22" letter-spacing="2">HOW IT WORKS</text>
+          <text x="0" y="30" fill="#fff" font-size="21">1. Operator presses key → battery sends an electric pulse along the wire.</text>
+          <text x="0" y="58" fill="#fff" font-size="21">2. The pulse energises the electromagnet at the receiver, producing a click.</text>
+          <text x="0" y="86" fill="#fff" font-size="21">3. Short and long pulses (dots and dashes) form Morse code letters.</text>
+        </g>
+      </svg>
+      <figcaption>Figure 1 — Simplified diagram of an electric telegraph circuit.</figcaption>
+    </figure>
+  </section>
+
+  <!-- SECTION 3: MEDIA -->
+  <section id="media">
+    <span class="eyebrow">Section 03</span>
+    <h2>TRANSMISSION MEDIA</h2>
+    <div class="grid cols-3">
+      <div class="card"><h3>TWISTED PAIR</h3><p>Insulated copper wires twisted together. Used in telephones and Ethernet (UTP/STP).</p></div>
+      <div class="card"><h3>COAXIAL CABLE</h3><p>Central conductor with shielding. Used in cable TV and older Ethernet.</p></div>
+      <div class="card"><h3>FIBRE OPTIC</h3><p>Glass core carrying light pulses. High bandwidth, low loss, immune to EMI.</p></div>
+      <div class="card"><h3>RADIO WAVES</h3><p>Omnidirectional wireless signals — Wi-Fi, mobile phones, AM/FM.</p></div>
+      <div class="card"><h3>MICROWAVES</h3><p>Line-of-sight wireless used for satellites and long-distance terrestrial links.</p></div>
+      <div class="card"><h3>INFRARED</h3><p>Short-range, line-of-sight signals — TV remotes and peripherals.</p></div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: NETWORKS -->
+  <section id="networks">
+    <span class="eyebrow">Section 04</span>
+    <h2>NETWORKS, TOPOLOGIES &amp; PROTOCOLS</h2>
+    <div class="grid cols-2">
+      <div>
+        <h3 style="color:#22d3ee">NETWORK TYPES</h3>
+        <ul class="clean">
+          <li><strong>PAN</strong> — Personal Area Network (Bluetooth)</li>
+          <li><strong>LAN</strong> — Local Area Network (home, office)</li>
+          <li><strong>MAN</strong> — Metropolitan Area Network (city)</li>
+          <li><strong>WAN</strong> — Wide Area Network (Internet)</li>
+        </ul>
+        <h3 style="color:#22d3ee;margin-top:20px">TOPOLOGIES</h3>
+        <ul class="clean">
+          <li><strong>Bus, Star, Ring, Mesh, Hybrid</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="color:#22d3ee">OSI MODEL</h3>
+        <ul class="clean">
+          <li>1. Physical &nbsp; 2. Data Link &nbsp; 3. Network</li>
+          <li>4. Transport &nbsp; 5. Session</li>
+          <li>6. Presentation &nbsp; 7. Application</li>
+        </ul>
+        <h3 style="color:#22d3ee;margin-top:20px">KEY PROTOCOLS</h3>
+        <p style="color:var(--muted)">TCP/IP, HTTP/HTTPS, FTP, SMTP, DNS, DHCP, ICMP.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: INSPIRATION -->
+  <section id="inspiration">
+    <span class="eyebrow">Section 05</span>
+    <h2>WHAT INSPIRES ME</h2>
+    <p style="color:var(--muted)">What inspires me most about the first telegraph invented by Samuel Morse is how it changed communication forever. Before the telegraph, messages took days or even weeks to travel long distances, but Morse’s invention made it possible to send information almost instantly using electrical signals. This innovation showed the power of creativity, determination, and technology in solving real-world problems.
+
+I am inspired by how a simple idea developed into a revolutionary system that connected people across cities and countries. 
+Morse work also teaches the importance of persistence, because he faced many challenges before the telegraph became successful. 
+The invention of the telegraph laid the foundation for modern communication systems such as telephones, mobile phones, and the internet.</p>
+    <div class="video" style="margin-top:16px">
+      <video controls preload="metadata">
+        <source src="VIDEO.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources">
+    <span class="eyebrow">Resources</span>
+    <h2>ASSIGNMENT &amp; RESOURCES</h2>
+    <div class="grid cols-2">
+      <div class="card">
+        <h3>ADVANCED DATA COMMUNICATION: PRINCIPLES AND APPLICATIONS OF SATELLITE</h3>
+        <p>Click the button below to open the full assignment in a new tab.</p>
+        <a class="btn" href="DICKSON%20PAA%20KWESI%20MAWUKO%20-%20DOGBE_PUIT24110050.pdf" target="_blank" rel="noopener">View Assignment ↗</a>
+      </div>
+      <div class="card">
+        <h3>One Million Coders — Web Development</h3>
+        <p>Sign up for the Web Development track:</p>
+        <a class="btn" href="https://1millioncoders.gov.gh/" target="_blank" rel="noopener">Sign Up ↗</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © <span id="y"></span> Dickson Paa Kwesi Mawuko - Dogbe — Data Communication Assignment
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
